@@ -1,0 +1,11 @@
+# Tableau temporary / auto-recovery files
+~*.twbr
+*.twbr
+
+# Excel / LibreOffice lock files
+~$*.xlsx
+.~lock.*#
+
+# OS junk
+.DS_Store
+Thumbs.db
